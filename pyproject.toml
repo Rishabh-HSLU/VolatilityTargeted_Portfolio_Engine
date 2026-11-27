@@ -1,0 +1,14 @@
+[project]
+name = "volatility-targeted-portfolio-engine"
+version = "0.1.0"
+description = "A multi-asset systematic portfolio engine"
+requires-python = ">=3.11"
+dependencies = ["polars>=1.0"]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["src/data", "src/observability", "src/board", "tests"]
+python_files = ["test_*.py"]
+
